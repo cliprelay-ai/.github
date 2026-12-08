@@ -1,5 +1,7 @@
 # ClipRelay AI
 
+> **New (2026-12-08):** **HappyWan** (Alibaba Wan 4 official release, 2–45s AI video generation & editing) is live at **.029/s (42% below official)** alongside **MAGI-2 (-22%)** and **Seedream 5.5 (-55%)** — see [happywan-45s-video-api-starter](https://github.com/cliprelay-ai/happywan-45s-video-api-starter) or [live pricing](https://cliprelayai.com/models/happywan).
+
 Generate video, images and text through one [ClipRelay AI](https://cliprelayai.com) gateway using an OpenAI-compatible API or remote MCP.
 
 [Pricing](https://cliprelayai.com/pricing) · [Calculator](https://cliprelayai.com/calculator) · [Status](https://cliprelayai.com/status) · [Providers](#providers) · [Remote MCP](https://cliprelayai.com/docs/mcp) · [Docs](https://cliprelayai.com/docs)
